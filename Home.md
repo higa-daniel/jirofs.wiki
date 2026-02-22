@@ -1,3 +1,9 @@
+Deploy:
+cd jiro_menu
+flutter build web
+cd build/web && npx vercel deploy --prod
+
+
 Option 1 – Deploy from your machine (fastest)
 cd jiro_menuflutter build webcd build/webnpx vercel deploy --prod
 First time: log in to Vercel when prompted and create/link a project.
