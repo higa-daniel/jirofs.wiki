@@ -1,6 +1,9 @@
 Deploy:
+
 cd jiro_menu
+
 flutter build web
+
 cd build/web && npx vercel deploy --prod
 
 
