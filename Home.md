@@ -25,7 +25,11 @@ cd build/web && npx vercel deploy --prod
 - JIRO menu anota os pedidos e envia para o JIRO CORE
 - Textos cortados
 
+# JIRO DB
+supabase
+
 # JIRO CORE
+- Vercel
 - Atualize o status dos pedidos
 - Backend em nestjs: endpoints api restful e crud vercel 
 - Websockets para atualizacao em tempo real
