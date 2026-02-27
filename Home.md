@@ -1,4 +1,4 @@
-# JIRO MENU (Garçom)
+# jiro_menu
 É o app padrão do salão do restaurante. Comanda deve ter 4 números além do QR code.
 - jiro menu anota os pedidos e envia para o backend
 - Exibe status da preoaracao do pedido dio to make http requests
@@ -12,23 +12,23 @@
 - Infra: aws, kafka para muitos pedidos e cache para melhorar dedempenho de consultas frequentes
 - Textos cortados
 
-# JIRO MENU TOTEM
+# jiro_menu_totem
 - Pré pago
 - Takeout
 
 ## Deploy
 ```
-cd jiro_menu
+cd jiro-menu
 flutter build web
 cd build/web && npx vercel deploy --prod
 ```
 - JIRO menu anota os pedidos e envia para o JIRO CORE
 - Textos cortados
 
-# JIRO DB
+# jiro-db
 supabase
 
-# JIRO CORE
+# jiro-api
 - Vercel
 - Atualize o status dos pedidos
 - Backend em nestjs: endpoints api restful e crud vercel 
@@ -37,12 +37,12 @@ supabase
 - Redis
 - Kafka
 
-# JIRO KDS
+# jiro-kds
 - Exibe status da preoaracao do pedido dio to make http requests
 - jiro kds tem a interface para visualizar os pedidos
 - Notificações para novos pedidos
 
-# JIRO POS
+# jiro-pos
 
 # BACKLOG
 
