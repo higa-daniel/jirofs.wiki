@@ -1,3 +1,6 @@
+# Use cases
+https://drive.google.com/file/d/1mHh0JsymFbP1JJQjiIfnJQZltz0dKwVf/view?usp=sharing
+
 # jiro_menu
 É o app padrão do salão do restaurante. Comanda deve ter 4 números além do QR code.
 - jiro menu anota os pedidos e envia para o backend
