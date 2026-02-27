@@ -45,3 +45,62 @@ supabase
 # JIRO POS
 
 # BACKLOG
+
+PLAN / RISKS wiki
+REQ wiki
+SYSDESIGN excalibur
+TESTS verification, integration, system, sexurity
+
+jIro chef
+Entrada de notas
+1) Cupom fiscal (Okaizen parser NF)
+2) Entrada no estoque
+3) Dados da entrada na nuvem
+4) Faturamento bruto
+
+jiro cost sheet
+1) CVM automático 
+2) Ficha técnica
+
+jiro bi
+Average delivery time
+Average check size
+Most popular orders
+Most popular ordering times
+Target locations
+
+Jiro menu
+Atokic design
+
+stack
+Android
+Nestjs
+Postgres
+Sequelize
+Jest
+Redis
+Docker
+Docker compose e kubernetes
+Eslint
+Prettier
+Commitzen
+Postgres
+NoSQL
+Microsserviços
+Sentry
+
+Hardware
+tablet
+impressora
+pinpad
+
+ER model
+Use cases
+Fluxo de pedido de delivery: Instagram →[ www.broncodelivery.com](http://www.broncodelivery.com/) → link para delivery cambui
+DESIGN SYSTEM
+https://betterprogramming.pub/building-design-systems-in-flutter-d52d66004070
+theme store, regular text, title, regular text, link
+https://medium.com/flutter/whats-new-in-flutter-3-10-b21db2c38c73
+
+
+https://www.similarweb.com/pt/website/ifood.com.br/competitors/#:~:text=brOs%205%20principais%20concorrentes%20de,br%2C%20com%20816.1K%20visitas.
