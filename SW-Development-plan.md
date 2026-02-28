@@ -2,25 +2,25 @@
 - https://drive.google.com/file/d/1mHh0JsymFbP1JJQjiIfnJQZltz0dKwVf/view?usp=sharing
 - Instagram → linktree -> jiro-menu
 - Use case padrão
-🔥 Fluxo do Pedido (Jiro WEB → KDS)
+🔥 Fluxo do Pedido (jiro-menu → jiro-kds)
 
-Cliente faz pedido no Jiro WEB
+Cliente faz pedido no jiro-menu
 
-Pedido salvo no Firestore
+Pedido salvo no jiro-db
 
-Cloud Function muda status para "novo"
+Cloud Function muda status para "novo" ???
 
-KDS escuta coleção orders
+jiro-kds escuta coleção orders
 
 Quando aparece novo pedido → toca som + imprime
 
 Cozinha muda para "preparando"
 
-POS enxerga status
+jiro-pos enxerga status
 
-BOY recebe notificação quando sair para entrega
+jiro-delivery recebe notificação quando sair para entrega
 
-Tudo em tempo real via Firestore snapshot listener.
+Tudo em tempo real via Firestore snapshot listener. ?
 
 # System design
 - excalidraw
@@ -30,7 +30,40 @@ Tudo em tempo real via Firestore snapshot listener.
 - GitHub Actions para CI/CD
 
 ## apps
+lib/
+├── core/
+├── modules/
+│   ├── auth/
+│   ├── order/
+│   ├── product/
+│   └── stock/
+├── shared/
+└── main.dart
+Use:
+
+Riverpod ou Bloc
+
+Freezed para models
+
+go_router para rotas
+
+Firebase rules bem definidas
+
+Multi-tenant (ESSENCIAL)
+
+Já construa pensando assim:
+
+restaurants/{restaurantId}/orders/{orderId}
+
 ### jiro_menu
+MVP do Jiro WEB (Primeira versão)
+Listagem de produtos
+Carrinho
+Finalizar pedido
+Salvar pedido
+Status do pedido
+Sem pagamento online inicialmente.
+
 - comanda deve ter 4 números além do QR code.
 - jiro menu anota os pedidos e envia para o backend
 - Exibe status da preoaracao do pedido dio to make http requests
@@ -100,6 +133,11 @@ Entrada de notas
 2) Entrada no estoque
 3) Dados da entrada na nuvem
 4) Faturamento bruto
+Dashboard de vendas
+CMV automático (baseado na ficha técnica)
+Entrada de NF
+Controle de estoque
+DRE simplificado
 
 ### jiro-ts
 1) CVM automático 
@@ -112,6 +150,8 @@ Average check size
 Most popular orders
 Most popular ordering times
 Target locations
+
+### jiro-delivery
 
 ## packages
 - core
