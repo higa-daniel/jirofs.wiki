@@ -42,6 +42,21 @@ cd build/web && npx vercel deploy --prod
 ### jiro-db
 supabase
 ER model
+Arquitetura de dados
+restaurants
+users
+products
+categories
+orders
+order_items
+tables
+deliveries
+stock_entries
+stock_outputs
+recipes (ficha técnica)
+suppliers
+nfe_entries
+cash_register
 
 ### jiro-api
 - Vercel
