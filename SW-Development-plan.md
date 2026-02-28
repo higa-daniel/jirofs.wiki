@@ -30,6 +30,7 @@ Tudo em tempo real via Firestore snapshot listener. ?
 - GitHub Actions para CI/CD
 
 ## apps
+```
 lib/
 ├── core/
 ├── modules/
@@ -39,6 +40,7 @@ lib/
 │   └── stock/
 ├── shared/
 └── main.dart
+```
 Use:
 
 Riverpod ou Bloc
@@ -161,21 +163,22 @@ Target locations
 - repositories
 
 # Stack
-Android
-Nestjs
-Postgres
-Sequelize
-Jest
-Redis
-Docker
-Docker compose e kubernetes
-Eslint
-Prettier
-Commitzen
-Postgres
-NoSQL
-Microsserviços
-Sentry
+- Flutter
+- NestJS / Jest
+- PostgreSQL
+- Prisma
+- Redis
+- Docker
+- Docker compose e kubernetes
+- Sentry
+
+# Architecture
+- Monorepo
+
+# Tools
+- Eslint
+- Prettier
+- Commitzen
 
 # Hardware
 tablet
