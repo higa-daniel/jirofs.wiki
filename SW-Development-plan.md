@@ -113,6 +113,21 @@ cd build/web && npx vercel deploy --prod
 
 ### jiro-db
 ER model
+Tabelas principais
+- mesas
+- pedidos
+- pedido_itens
+- produtos
+- usuarios (garçom)
+
+Status do pedido
+- aberto
+- enviado_cozinha
+- em_preparo
+- pronto
+- entregue
+- fechado
+
 #### Arquitetura de dados
 1. restaurant
 - id
@@ -211,6 +226,7 @@ Target locations
 # Stack
 - Flutter
 - NestJS / Jest
+- Websockets via NestJS
 - PostgreSQL
 - Prisma
 - Redis
