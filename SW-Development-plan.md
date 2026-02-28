@@ -5,8 +5,12 @@
 # System design
 - excalidraw
 
-# Backlog
-## jiro_menu
+# jirofs
+- Melos (gerenciar monorepo Flutter)
+- GitHub Actions para CI/CD
+
+## apps
+### jiro_menu
 - comanda deve ter 4 números além do QR code.
 - jiro menu anota os pedidos e envia para o backend
 - Exibe status da preoaracao do pedido dio to make http requests
@@ -22,11 +26,11 @@
 - Exporta pdf
 - Atomic design
 
-## jiro_menu_totem
+### jiro_menu_totem
 - Pré pago
 - Takeout
 
-### Deploy
+#### Deploy
 ```
 cd jiro-menu
 flutter build web
@@ -35,11 +39,11 @@ cd build/web && npx vercel deploy --prod
 - JIRO menu anota os pedidos e envia para o JIRO CORE
 - Textos cortados
 
-## jiro-db
+### jiro-db
 supabase
 ER model
 
-## jiro-api
+### jiro-api
 - Vercel
 - Atualize o status dos pedidos
 - Backend em nestjs: endpoints api restful e crud vercel 
@@ -48,31 +52,38 @@ ER model
 - Redis
 - Kafka
 
-## jiro-kds
+### jiro-kds
 - Exibe status da preoaracao do pedido dio to make http requests
 - jiro kds tem a interface para visualizar os pedidos
 - Notificações para novos pedidos
 
-## jiro-pos
+### jiro-pos
 
-## jiro-chef
+### jiro-chef
 Entrada de notas
 1) Cupom fiscal (leitor e parser NF)
 2) Entrada no estoque
 3) Dados da entrada na nuvem
 4) Faturamento bruto
 
-## jiro-ts
+### jiro-ts
 1) CVM automático 
 2) Ficha técnica
 
-## jiro-bi
+### jiro-bi
 Previsão de faturamento do dia
 Average delivery time
 Average check size
 Most popular orders
 Most popular ordering times
 Target locations
+
+## packages
+- core
+- design system
+- data_models
+- services
+- repositories
 
 # Stack
 Android
