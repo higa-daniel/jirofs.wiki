@@ -24,6 +24,16 @@ Tudo em tempo real via Firestore snapshot listener. ?
 
 # System design
 - excalidraw
+Se quiser transformar em SaaS
+Multi-tenant (restaurant_id em tudo)
+Sistema de assinatura
+Stripe recorrente
+Subdomínio automático:
+nomedorestaurante.seusite.com
+
+# Cloud
+- Frontend: vercel
+- Backend: Vercel (verificar viabilidade de usar Railway ou Render depois) / Supabase 
 
 # jirofs
 - Melos (gerenciar monorepo Flutter)
@@ -80,6 +90,13 @@ Sem pagamento online inicialmente.
 - Textos cortados
 - Exporta pdf
 - Atomic design
+Se quiser parecer nível Goomer:
+Sticky carrinho inferior
+Categorias com scroll horizontal
+Animação suave
+Skeleton loading
+Imagens comprimidas
+PWA (instalável)
 
 ### jiro_menu_totem
 - Pré pago
@@ -95,15 +112,44 @@ cd build/web && npx vercel deploy --prod
 - Textos cortados
 
 ### jiro-db
-supabase
 ER model
-Arquitetura de dados
-restaurants
+#### Arquitetura de dados
+1. restaurant
+- id
+- logo
+- slug
+- whatsapp
+
+2. categories
+- id
+- restaurant_id
+- name
+- order
+
+3. products
+- id
+- category_id
+- name
+- description
+- price
+- image
+- status: active, inactive
+
+4. orders
+Pedido
+id
+restaurant_id
+itens (json ou tabela relacional)
+valor_total
+status
+created_at
+
+Gerar link:
+https://wa.me/5511999999999?text=PEDIDO_FORMATADO
+
+4. order_items
 users
-products
-categories
-orders
-order_items
+
 tables
 deliveries
 stock_entries
@@ -141,7 +187,7 @@ Entrada de NF
 Controle de estoque
 DRE simplificado
 
-### jiro-ts
+### jiro-recipes
 1) CVM automático 
 2) Ficha técnica
 
@@ -182,7 +228,7 @@ Target locations
 
 # Hardware
 tablet
-impressora
+impressora térmica de rede (Ethernet / Wifi)
 pinpad
 
 # Risks
