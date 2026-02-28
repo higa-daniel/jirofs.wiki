@@ -1,6 +1,26 @@
 # Use cases
 - https://drive.google.com/file/d/1mHh0JsymFbP1JJQjiIfnJQZltz0dKwVf/view?usp=sharing
 - Instagram → linktree -> jiro-menu
+- Use case padrão
+🔥 Fluxo do Pedido (Jiro WEB → KDS)
+
+Cliente faz pedido no Jiro WEB
+
+Pedido salvo no Firestore
+
+Cloud Function muda status para "novo"
+
+KDS escuta coleção orders
+
+Quando aparece novo pedido → toca som + imprime
+
+Cozinha muda para "preparando"
+
+POS enxerga status
+
+BOY recebe notificação quando sair para entrega
+
+Tudo em tempo real via Firestore snapshot listener.
 
 # System design
 - excalidraw
