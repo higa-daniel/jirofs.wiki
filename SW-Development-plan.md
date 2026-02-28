@@ -55,18 +55,18 @@ ER model
 
 ## jiro-pos
 
-# jiro-chef
+## jiro-chef
 Entrada de notas
 1) Cupom fiscal (leitor e parser NF)
 2) Entrada no estoque
 3) Dados da entrada na nuvem
 4) Faturamento bruto
 
-# jiro-ts
+## jiro-ts
 1) CVM automático 
 2) Ficha técnica
 
-# jiro-bi
+## jiro-bi
 Previsão de faturamento do dia
 Average delivery time
 Average check size
