@@ -74,7 +74,7 @@ Most popular orders
 Most popular ordering times
 Target locations
 
-# stack
+# Stack
 Android
 Nestjs
 Postgres
@@ -91,7 +91,7 @@ NoSQL
 Microsserviços
 Sentry
 
-# hardware
+# Hardware
 tablet
 impressora
 pinpad
