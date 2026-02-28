@@ -22,6 +22,53 @@ jiro-delivery recebe notificação quando sair para entrega
 
 Tudo em tempo real via Firestore snapshot listener. ?
 
+Como o sistema vai funcionar na prática
+👨‍🍳 Garçom
+
+Seleciona mesa
+
+Adiciona produtos
+
+Envia pedido
+
+Pode editar antes de fechar
+
+🍔 Cozinha
+
+Tela dedicada:
+
+Recebe pedido via WebSocket
+
+Muda status:
+
+Recebido
+
+Em preparo
+
+Pronto
+
+💰 Caixa
+
+Fecha conta
+
+Divide pagamento
+
+PIX / Crédito / Débito
+
+Emite relatório diário
+
+📦 Estoque
+
+Ficha técnica do produto
+
+Baixa automática de insumos
+
+Cálculo de CMV
+
+Alerta de estoque mínimo
+
+Aqui entra seu lado programador forte 😄
+
 # System design
 - excalidraw
 Se quiser transformar em SaaS
@@ -30,6 +77,17 @@ Sistema de assinatura
 Stripe recorrente
 Subdomínio automático:
 nomedorestaurante.seusite.com
+Separe por domínio:
+```
+/modules
+   /auth
+   /users
+   /mesas
+   /pedidos
+   /estoque
+   /financeiro
+   /relatorios
+```
 
 # Cloud
 - Frontend: vercel
@@ -158,6 +216,21 @@ itens (json ou tabela relacional)
 valor_total
 status
 created_at
+pedido_id
+produto_id
+quantidade
+preco_unitario
+
+estoque_movimentacoes
+insumo_id
+tipo (entrada/saida)
+quantidade
+motivo
+financeiro_lancamentos
+tipo (receita/despesa)
+valor
+categoria
+forma_pagamento
 
 Gerar link:
 https://wa.me/5511999999999?text=PEDIDO_FORMATADO
@@ -182,6 +255,19 @@ cash_register
 - Autenticacao e autorizacao
 - Redis
 - Kafka
+```
+modules/
+   auth
+   tenants
+   users
+   mesas
+   pedidos
+   cozinha
+   estoque
+   financeiro
+   relatorios
+   pagamentos
+```
 
 ### jiro-kds
 - Exibe status da preoaracao do pedido dio to make http requests
@@ -213,6 +299,12 @@ Average check size
 Most popular orders
 Most popular ordering times
 Target locations
+Faturamento diário
+Ticket médio
+Produto mais vendido
+CMV
+Margem bruta
+Ranking de garçons
 
 ### jiro-delivery
 
